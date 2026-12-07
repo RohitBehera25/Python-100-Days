@@ -36,9 +36,24 @@ So far, **14 lessons** have been completed, covering Python fundamentals, contro
 
 ---
 
+## How to Install Python (Quick Guide)
+
+- **Windows:** Download the installer from [python.org](https://www.python.org/downloads/), run it, and check **"Add python.exe to PATH"** before clicking **Install Now**.
+- **macOS:** Download from [python.org](https://www.python.org/downloads/) or run `brew install python` via Homebrew.
+- **Linux (Ubuntu/Debian):** Run `sudo apt update && sudo apt install python3`.
+
+Verify your installation in a terminal:
+
+```bash
+python --version
+```
+*(Use `python3 --version` on macOS/Linux if `python` is not mapped.)*
+
+---
+
 ## How to Run
 
-Make sure Python 3 is installed, then run any lesson file from the repository root:
+Run any lesson file from the repository root:
 
 ```bash
 python 01_Basics.py
