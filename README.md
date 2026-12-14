@@ -6,7 +6,7 @@ A personal learning log and code repository for learning Python from the basics 
 
 ## Progress & Topics Covered
 
-So far, **14 lessons** have been completed, covering Python fundamentals, control flow, built-in utilities, modules, and strings.
+So far, **17 lessons** have been completed, covering Python fundamentals, control flow, built-in utilities, modules, strings, lists, and tuples.
 
 | # | File | Topic | Key Concepts Learned |
 | :-: | :--- | :--- | :--- |
@@ -24,6 +24,9 @@ So far, **14 lessons** have been completed, covering Python fundamentals, contro
 | 12 | [`12_modules.py`](./12_modules.py) | **Python Modules** | Using standard library modules: `math` (`pi`, `factorial`, `pow`, `sqrt`), `random` (`randint`, `shuffle`), `time` (`time`, `ctime`, `sleep`), and `os` (`getcwd`, `listdir`) |
 | 13 | [`13_strings.py`](./13_strings.py) | **Strings Fundamentals** | Strings as Unicode character sequences; single, double, and multi-line (`"""`) quotes; positive & negative indexing; slicing with step & string reversal (`[::-1]`); string immutability and `del` |
 | 14 | [`14_stringOperations.py`](./14_stringOperations.py) | **String Operations** | Arithmetic (`+` concatenation, `*` repetition), relational (lexicographical comparison & case order), logical (`and`, `or`, `not` with empty `""` vs non-empty truthiness), looping over strings/slices, and membership (`in`, `not in`) |
+| 15 | [`15_stringFunctions.py`](./15_stringFunctions.py) | **String Functions & Methods** | `len()`, `max()`, `min()`, `sorted()` (with `reverse=True`), case methods (`capitalize()`, `title()`, `upper()`, `lower()`, `swapcase()`), `count()`, `find()` vs `index()`, `startswith()` / `endswith()`, `format()`, validation checks (`isalnum()`, `isalpha()`, `isdecimal()`, `isdigit()`, `isidentifier()`), `split()`, `join()`, `replace()`, and `strip()` |
+| 16 | [`16_List.py`](./16_List.py) | **Lists** | Lists vs arrays; indexing, editing, adding (`append()`, `insert()`), and deleting (`del`, `remove()`); `len()`, `max()`, `min()`, `sum()`, `sorted()`, `count()`; exercises: word capitalization, extracting email usernames, and removing duplicates |
+| 17 | [`17_Tuples.py`](./17_Tuples.py) | **Tuples** | Ordered immutable collections (`()`, `tuple()`); single-element tuple syntax with trailing comma (`("One",)`), nested tuples, indexing, immutability vs lists, concatenation concept, and deleting with `del` |
 
 ---
 
@@ -32,7 +35,8 @@ So far, **14 lessons** have been completed, covering Python fundamentals, contro
 - **Core Foundations:** `print()` formatting, dynamic typing/binding, user input, and explicit type casting.
 - **Operators & Control Flow:** Logical, bitwise, identity, and membership operators; `if`/`elif`/`else`; `while` and `for` loops; `range()`; nested loops; `break`, `continue`, and `pass`.
 - **Built-ins & Standard Library:** 15 core built-in functions plus hands-on usage of `math`, `random`, `time`, and `os`.
-- **Strings:** Creation, indexing, slicing, immutability, concatenation/repetition, lexicographical comparison, truthiness, iteration, and membership checks.
+- **Strings:** Creation, indexing, slicing, immutability, concatenation/repetition, lexicographical comparison, truthiness, iteration, membership checks, and built-in string methods (`split()`, `join()`, `format()`, `find()`/`index()`, `replace()`, `strip()`, validation checks).
+- **Lists & Tuples:** Mutable lists vs immutable tuples, indexing, adding/editing/deleting (`append()`, `insert()`, `del`, `remove()`), single-element tuple syntax, and practical exercises (sentence capitalization, email username extraction, duplicate removal).
 
 ---
 
